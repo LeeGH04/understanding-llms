@@ -1,3 +1,6 @@
+# JetBrains IDE
+.idea/
+
 # Serena MCP 프로젝트 캐시
 .serena/
 
