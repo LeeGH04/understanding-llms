@@ -1,0 +1,21 @@
+# Serena MCP 프로젝트 캐시
+.serena/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 로컬 스크래치/체크포인트
+scratch/
+*.ckpt
+*.pt
+checkpoints/
+
+# OS
+.DS_Store
