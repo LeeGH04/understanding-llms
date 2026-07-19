@@ -22,3 +22,7 @@ checkpoints/
 
 # OS
 .DS_Store
+
+# 세션 연속성 문서 (개인 워크플로/경로 — 공유 제외)
+docs/HANDOFF.md
+docs/NEXT_SESSION_PROMPT.md
