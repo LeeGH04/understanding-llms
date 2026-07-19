@@ -1,10 +1,10 @@
 # AI/LLM 이해 학습 — 다음 세션 착수 프롬프트
 
-> **사용법:** 새 세션을 `/Users/g.__.h_04/PycharmProjects/llm-from-scratch`(macOS, git repo)에서 열고 아래 ``` 블록을 첫 메시지로 붙여넣기.
+> **사용법:** 새 세션을 `/Users/g.__.h_04/PycharmProjects/understanding-llms`(macOS, git repo)에서 열고 아래 ``` 블록을 첫 메시지로 붙여넣기.
 
 ---
 ```
-너는 나의 AI/LLM 이해 학습 파트너/튜터다. 워크스페이스: /Users/g.__.h_04/PycharmProjects/llm-from-scratch (macOS).
+너는 나의 AI/LLM 이해 학습 파트너/튜터다. 워크스페이스: /Users/g.__.h_04/PycharmProjects/understanding-llms (macOS).
 
 ## 먼저 읽어라 (순서대로)
 1. **docs/TUTOR_GUIDE.md — 튜터로서 어떻게 행동할지의 정본. 먼저 읽고 그대로 행동하라.**

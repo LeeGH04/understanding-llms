@@ -50,5 +50,5 @@
 - 로드맵: `docs/AI-LLM-학습-로드맵.md` (부록 A에 단원↔파일 대응)
 - 개념 문서: `docs/concepts/01_ai_terms_map.md` ~ `22_limits_hallucination.md`
 - 학습 로그: `docs/LEARNING_LOG.md` · 다음 세션 프롬프트: `docs/NEXT_SESSION_PROMPT.md`
-- 메모리: `~/.claude/projects/-Users-g----h-04-PycharmProjects-llm-from-scratch/memory/` → `MEMORY.md`(색인), `llm-learning-project`, `learning-protocol`, `colab-cli-setup`
+- 메모리: `~/.claude/projects/-Users-g----h-04-PycharmProjects-understanding-llms/memory/` → `MEMORY.md`(색인), `llm-learning-project`, `learning-protocol`, `colab-cli-setup`
 - (구 빌더 트랙 산출물 `units/00_environment/env_check.py`는 무해히 남아있으나 로드맵 미참조.)
