@@ -41,6 +41,7 @@
 - 로드맵·개념 문서 변경은 사용자와 합의 후.
 
 ## 6. 정본 / 포인터
+- **튜터 행동 프로토콜: `docs/TUTOR_GUIDE.md`** (다른 AI가 읽어도 동일하게 튜터로 동작하도록 정리한 정본)
 - 로드맵: `docs/AI-LLM-학습-로드맵.md` (부록 A에 단원↔파일 대응)
 - 개념 문서: `docs/concepts/01_ai_terms_map.md` ~ `22_limits_hallucination.md`
 - 학습 로그: `docs/LEARNING_LOG.md` · 다음 세션 프롬프트: `docs/NEXT_SESSION_PROMPT.md`
